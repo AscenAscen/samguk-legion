@@ -1,0 +1,703 @@
+{
+  "start": {
+    "generals": [
+      "liubei",
+      "guanyu",
+      "zhangfei"
+    ],
+    "tactics": [
+      "charge",
+      "rocks"
+    ],
+    "formations": [
+      "fish"
+    ]
+  },
+  "chapters": [
+    {
+      "id": "ch1",
+      "name": "1장 · 황건적의 난에서 호뢰관까지",
+      "stages": [
+        {
+          "id": "s1",
+          "name": "탁현 의병",
+          "place": "탁현",
+          "map": [
+            0.1,
+            0.22
+          ],
+          "desc": "도원에서 의형제를 맺은 세 사람의 첫 싸움. 황건적 잡병을 몰아내자.",
+          "enemy": {
+            "generals": [
+              "chengyuanzhi",
+              "generic:infantry",
+              "generic:spear"
+            ],
+            "formation": "fish",
+            "levels": [
+              1,
+              1,
+              1
+            ],
+            "soldiers": 75,
+            "morale": 80,
+            "power": 1.0
+          },
+          "rules": {},
+          "ruleText": "첫 전투: 적이 적고 사기도 낮습니다. 전법 버튼을 눌러 보세요.",
+          "rewards": {
+            "exp": 100,
+            "tactics": [
+              "fire"
+            ]
+          },
+          "pre": {
+            "bg": "peach",
+            "lines": [
+              {
+                "who": "narrator",
+                "text": "후한 말, 누런 두건을 두른 황건적이 온 나라를 휩쓸었다."
+              },
+              {
+                "who": "liubei",
+                "text": "나라가 어지러운데 힘없는 백성만 고통받는구나…"
+              },
+              {
+                "who": "zhangfei",
+                "text": "형님! 나 장비, 가진 재산을 털어 의병을 모으겠소!"
+              },
+              {
+                "who": "guanyu",
+                "text": "관우라 하오. 뜻을 함께하고 싶소."
+              },
+              {
+                "who": "liubei",
+                "text": "그렇다면 이 복숭아 동산에서 형제의 의를 맺읍시다."
+              },
+              {
+                "who": "narrator",
+                "text": "같은 날 태어나지 못했으나, 같은 날 죽기를 바라노라 — 도원결의."
+              },
+              {
+                "who": "zhangfei",
+                "text": "마침 탁현에 황건적 정원지가 쳐들어온다 하오. 첫 싸움이오!"
+              }
+            ]
+          },
+          "post": {
+            "bg": "camp",
+            "lines": [
+              {
+                "who": "guanyu",
+                "text": "정원지를 물리쳤습니다, 형님."
+              },
+              {
+                "who": "liubei",
+                "text": "모두 잘 싸웠소. 그런데 이 병법서… 불로 적을 치는 법이 적혀 있구려."
+              },
+              {
+                "who": "narrator",
+                "text": "병법서 「화계」를 얻었다."
+              }
+            ]
+          }
+        },
+        {
+          "id": "s2",
+          "name": "청주성 구원",
+          "place": "청주",
+          "map": [
+            0.24,
+            0.4
+          ],
+          "desc": "황건적에게 포위된 청주성을 구하라. 적은 많지만 오합지졸이다.",
+          "enemy": {
+            "generals": [
+              "zhangbao",
+              "generic:infantry",
+              "generic:archer",
+              "generic:spear"
+            ],
+            "formation": "fish",
+            "levels": [
+              2,
+              2,
+              2,
+              2
+            ],
+            "soldiers": 120,
+            "power": 1.05
+          },
+          "rules": {
+            "moraleLossMul": [
+              1,
+              1.3
+            ]
+          },
+          "ruleText": "오합지졸: 적 사기가 1.3배 빨리 떨어집니다.",
+          "rewards": {
+            "exp": 120,
+            "formations": [
+              "crane"
+            ]
+          },
+          "pre": {
+            "bg": "camp",
+            "lines": [
+              {
+                "who": "narrator",
+                "text": "청주 태수가 구원을 청해 왔다. 성 밖은 황건적으로 가득하다."
+              },
+              {
+                "who": "zhangbao",
+                "text": "푸른 하늘은 이미 죽었다! 누런 하늘이 일어나리라!"
+              },
+              {
+                "who": "liubei",
+                "text": "저들은 수는 많으나 기세만 꺾으면 흩어질 것이오."
+              }
+            ]
+          },
+          "post": {
+            "bg": "camp",
+            "lines": [
+              {
+                "who": "zhangbao",
+                "text": "물러나라! 광종으로 물러나라!"
+              },
+              {
+                "who": "guanyu",
+                "text": "양 날개로 감싸는 진형이 잘 먹혀들었습니다."
+              },
+              {
+                "who": "narrator",
+                "text": "진형 「학익진」을 배웠다."
+              }
+            ]
+          }
+        },
+        {
+          "id": "s3",
+          "name": "광종 야습",
+          "place": "광종",
+          "map": [
+            0.4,
+            0.24
+          ],
+          "desc": "밤을 틈타 장보의 진영을 친다. 어둠 속에서는 화살이 멀리 가지 않는다.",
+          "enemy": {
+            "generals": [
+              "zhangbao",
+              "generic:strategist",
+              "generic:archer",
+              "generic:infantry",
+              "generic:spear"
+            ],
+            "formation": "crane",
+            "levels": [
+              5,
+              5,
+              5,
+              5,
+              5
+            ],
+            "soldiers": 135,
+            "power": 1.15
+          },
+          "rules": {
+            "night": true
+          },
+          "ruleText": "밤: 양쪽 궁병·책사병 사거리 -30%.",
+          "rewards": {
+            "exp": 140,
+            "tactics": [
+              "wall"
+            ]
+          },
+          "pre": {
+            "bg": "night",
+            "lines": [
+              {
+                "who": "zhangfei",
+                "text": "달도 없는 밤이오. 적은 우리가 올 줄 모르겠지!"
+              },
+              {
+                "who": "liubei",
+                "text": "우리 궁병도 멀리 보지 못하니 가까이 붙어 싸웁시다."
+              }
+            ]
+          },
+          "post": {
+            "bg": "night",
+            "lines": [
+              {
+                "who": "liubei",
+                "text": "병사들을 지켜 낸 방패 진법… 이것도 기록해 둡시다."
+              },
+              {
+                "who": "narrator",
+                "text": "병법서 「철벽」을 얻었다."
+              }
+            ]
+          }
+        },
+        {
+          "id": "s4",
+          "name": "상산의 젊은 장수",
+          "place": "상산",
+          "map": [
+            0.53,
+            0.46
+          ],
+          "desc": "황건 잔당의 기병대에 맞서던 한 젊은 장수를 돕는다. 우리 병사가 적보다 적다.",
+          "enemy": {
+            "generals": [
+              "generic:cavalry",
+              "generic:cavalry",
+              "generic:infantry",
+              "generic:archer",
+              "generic:spear"
+            ],
+            "formation": "awl",
+            "levels": [
+              6,
+              6,
+              6,
+              6,
+              6
+            ],
+            "soldiers": 150,
+            "power": 1.3
+          },
+          "playerSoldiers": 125,
+          "rules": {},
+          "ruleText": "열세: 아군 병사 125명, 적 150명.",
+          "rewards": {
+            "exp": 160,
+            "tactics": [
+              "ambush"
+            ],
+            "generals": [
+              "zhaoyun"
+            ]
+          },
+          "pre": {
+            "bg": "camp",
+            "lines": [
+              {
+                "who": "narrator",
+                "text": "상산 땅에서 홀로 황건 기병을 막아서는 백마의 장수가 있었다."
+              },
+              {
+                "who": "zhaoyun",
+                "text": "상산의 조자룡이오! 백성을 해치는 자는 내 창을 피하지 못하리라!"
+              },
+              {
+                "who": "liubei",
+                "text": "저 장수를 도웁시다! 기병이 많으니 창병을 앞세우시오."
+              }
+            ]
+          },
+          "post": {
+            "bg": "camp",
+            "lines": [
+              {
+                "who": "zhaoyun",
+                "text": "도와주셔서 고맙소. 유비 공의 뜻이라면 이 창을 바치겠소."
+              },
+              {
+                "who": "liubei",
+                "text": "자룡, 그대 같은 장수를 얻으니 천군만마를 얻은 듯하오."
+              },
+              {
+                "who": "narrator",
+                "text": "조운이 합류했다! 병법서 「매복」을 얻었다."
+              }
+            ]
+          }
+        },
+        {
+          "id": "s5",
+          "name": "광종 결전",
+          "place": "광종",
+          "map": [
+            0.66,
+            0.24
+          ],
+          "desc": "황건적의 우두머리 장각. 요술로 시간을 끌면 원군이 몰려온다. 제한 시간 안에 이겨야 한다.",
+          "enemy": {
+            "generals": [
+              "zhangjiao",
+              "zhangbao",
+              "generic:infantry",
+              "generic:spear",
+              "generic:archer"
+            ],
+            "formation": "circle",
+            "levels": [
+              8,
+              8,
+              8,
+              8,
+              8
+            ],
+            "hpBoost": [
+              2.0,
+              1.2,
+              1,
+              1,
+              1
+            ],
+            "soldiers": 150,
+            "power": 1.3
+          },
+          "rules": {
+            "timeLimitSec": 150,
+            "timeoutLoses": 0
+          },
+          "ruleText": "제한 시간 150초: 시간 안에 이기지 못하면 패배. 장각 체력 1.5배.",
+          "rewards": {
+            "exp": 180,
+            "formations": [
+              "circle"
+            ]
+          },
+          "pre": {
+            "bg": "night",
+            "lines": [
+              {
+                "who": "zhangjiao",
+                "text": "하늘의 뜻이 나에게 있다! 번개여, 저들을 태워라!"
+              },
+              {
+                "who": "guanyu",
+                "text": "요술이 무섭다 한들 칼보다 빠르겠소. 서두릅시다."
+              }
+            ]
+          },
+          "post": {
+            "bg": "camp",
+            "lines": [
+              {
+                "who": "narrator",
+                "text": "장각이 쓰러지고 황건적의 난은 저물어 갔다."
+              },
+              {
+                "who": "liubei",
+                "text": "둥글게 서로를 지키는 진형 덕에 요술을 버텨 냈소."
+              },
+              {
+                "who": "narrator",
+                "text": "진형 「방원진」을 배웠다."
+              }
+            ]
+          }
+        },
+        {
+          "id": "s6",
+          "name": "강가의 선봉전",
+          "place": "산조",
+          "map": [
+            0.78,
+            0.48
+          ],
+          "desc": "폭군 동탁을 치려 제후들이 모였다. 강가에서 동탁군 선봉과 맞선다.",
+          "enemy": {
+            "generals": [
+              "generic:cavalry",
+              "generic:infantry",
+              "generic:spear",
+              "generic:archer",
+              "generic:cavalry"
+            ],
+            "formation": "awl",
+            "levels": [
+              9,
+              9,
+              9,
+              9,
+              9
+            ],
+            "soldiers": 150,
+            "power": 1.4
+          },
+          "rules": {
+            "river": true
+          },
+          "ruleText": "강가: 수공 위력 2배, 기병 속도 -15%.",
+          "rewards": {
+            "exp": 200,
+            "tactics": [
+              "water"
+            ]
+          },
+          "pre": {
+            "bg": "camp",
+            "lines": [
+              {
+                "who": "narrator",
+                "text": "동탁이 황제를 손에 쥐고 낙양을 짓밟았다. 제후들이 반동탁 연합을 맺는다."
+              },
+              {
+                "who": "zhangfei",
+                "text": "형님, 우리도 끼어야지! 동탁 놈의 선봉이 강을 건너오고 있소."
+              },
+              {
+                "who": "liubei",
+                "text": "강물을 우리 편으로 만들 수 있다면…"
+              }
+            ]
+          },
+          "post": {
+            "bg": "camp",
+            "lines": [
+              {
+                "who": "zhaoyun",
+                "text": "물살에 적 기병이 휩쓸려 갔습니다!"
+              },
+              {
+                "who": "narrator",
+                "text": "병법서 「수공」을 얻었다."
+              }
+            ]
+          }
+        },
+        {
+          "id": "s7",
+          "name": "사수관 전초",
+          "place": "사수관 앞",
+          "map": [
+            0.62,
+            0.7
+          ],
+          "desc": "사수관으로 가는 길목. 동탁군이 곳곳에 복병을 숨겨 두었다.",
+          "enemy": {
+            "generals": [
+              "generic:infantry",
+              "generic:spear",
+              "generic:archer",
+              "generic:cavalry",
+              "generic:strategist"
+            ],
+            "formation": "crane",
+            "levels": [
+              9,
+              9,
+              9,
+              9,
+              9
+            ],
+            "soldiers": 150,
+            "power": 1.32
+          },
+          "rules": {
+            "enemyAmbush": true
+          },
+          "ruleText": "적 매복: 전장 가운데 앞쪽 두 곳에 보이지 않는 복병이 있습니다.",
+          "rewards": {
+            "exp": 220,
+            "formations": [
+              "awl"
+            ]
+          },
+          "pre": {
+            "bg": "camp",
+            "lines": [
+              {
+                "who": "guanyu",
+                "text": "길이 좁고 숲이 우거졌소. 복병이 있을 것이오."
+              },
+              {
+                "who": "liubei",
+                "text": "선봉이 함부로 앞서지 않도록 하시오."
+              }
+            ]
+          },
+          "post": {
+            "bg": "camp",
+            "lines": [
+              {
+                "who": "zhaoyun",
+                "text": "기병을 송곳처럼 세워 단숨에 뚫었습니다."
+              },
+              {
+                "who": "narrator",
+                "text": "진형 「추행진」을 배웠다."
+              }
+            ]
+          }
+        },
+        {
+          "id": "s8",
+          "name": "사수관 · 화웅",
+          "place": "사수관",
+          "map": [
+            0.44,
+            0.76
+          ],
+          "desc": "동탁군 맹장 화웅이 연합군 장수들을 연달아 베었다. 관우가 나선다.",
+          "enemy": {
+            "generals": [
+              "huaxiong",
+              "generic:cavalry",
+              "generic:spear",
+              "generic:archer",
+              "generic:infantry"
+            ],
+            "formation": "fish",
+            "levels": [
+              10,
+              10,
+              10,
+              10,
+              10
+            ],
+            "hpBoost": [
+              2.2,
+              1.1,
+              1.1,
+              1.1,
+              1.1
+            ],
+            "soldiers": 150,
+            "power": 1.5
+          },
+          "requires": [
+            "guanyu"
+          ],
+          "rules": {},
+          "ruleText": "관우 출전 필수. 화웅 체력 1.6배.",
+          "rewards": {
+            "exp": 250
+          },
+          "pre": {
+            "bg": "gate",
+            "lines": [
+              {
+                "who": "huaxiong",
+                "text": "연합군에는 나와 겨룰 장수가 하나도 없느냐!"
+              },
+              {
+                "who": "guanyu",
+                "text": "이 술이 식기 전에 돌아오겠소."
+              }
+            ]
+          },
+          "post": {
+            "bg": "gate",
+            "lines": [
+              {
+                "who": "narrator",
+                "text": "관우가 돌아왔을 때, 술잔은 아직 따뜻했다고 한다."
+              },
+              {
+                "who": "zhangfei",
+                "text": "역시 둘째 형님이오! 다음은 호뢰관이다!"
+              }
+            ]
+          }
+        },
+        {
+          "id": "s9",
+          "name": "호뢰관 · 여포",
+          "place": "호뢰관",
+          "map": [
+            0.24,
+            0.72
+          ],
+          "desc": "천하무적 여포가 호뢰관을 지킨다. 여포를 쓰러뜨리지 않고 그 부대를 무너뜨리면 여포가 마음을 돌릴지도 모른다.",
+          "enemy": {
+            "generals": [
+              "lubu",
+              "dongzhuo",
+              "generic:cavalry",
+              "generic:spear",
+              "generic:archer"
+            ],
+            "formation": "awl",
+            "levels": [
+              10,
+              10,
+              10,
+              10,
+              10
+            ],
+            "hpBoost": [
+              3.0,
+              1.6,
+              1.2,
+              1.2,
+              1.2
+            ],
+            "soldiers": 150,
+            "power": 1.8
+          },
+          "rules": {},
+          "ruleText": "여포 체력 2배. 여포를 격파하지 않고 적 전군을 붕괴시켜 이기면 여포 합류.",
+          "capture": {
+            "general": "lubu",
+            "text": "여포를 쓰러뜨리지 말고 적 전군을 붕괴시켜 승리"
+          },
+          "rewards": {
+            "exp": 300
+          },
+          "pre": {
+            "bg": "gate",
+            "lines": [
+              {
+                "who": "lubu",
+                "text": "사람 중에는 여포, 말 중에는 적토라 했다. 덤벼라!"
+              },
+              {
+                "who": "zhangfei",
+                "text": "성 셋 달린 종놈아! 이 장비가 상대해 주마!"
+              },
+              {
+                "who": "liubei",
+                "text": "셋이 함께 맞섭시다. 여포 하나에 매달리지 말고, 그 군대를 무너뜨리시오."
+              }
+            ]
+          },
+          "post": {
+            "bg": "gate",
+            "lines": [
+              {
+                "who": "narrator",
+                "text": "호뢰관의 세 영웅, 유비·관우·장비의 이름이 천하에 퍼졌다."
+              },
+              {
+                "who": "liubei",
+                "text": "길은 아직 멀다. 그러나 함께라면 두렵지 않소."
+              },
+              {
+                "who": "narrator",
+                "text": "— 1장 끝 —"
+              }
+            ]
+          },
+          "capturePost": {
+            "bg": "gate",
+            "lines": [
+              {
+                "who": "lubu",
+                "text": "…병사를 잃고도 나를 살려 두다니. 유비, 너는 이상한 놈이구나."
+              },
+              {
+                "who": "liubei",
+                "text": "무예만큼은 천하제일이오. 함께하겠소?"
+              },
+              {
+                "who": "lubu",
+                "text": "흥, 잠시 몸을 맡겨 주지."
+              },
+              {
+                "who": "narrator",
+                "text": "여포가 합류했다!"
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

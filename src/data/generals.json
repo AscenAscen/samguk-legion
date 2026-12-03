@@ -1,0 +1,16 @@
+[
+  {"id": "liubei", "name": "유비", "faction": "촉", "troop": "infantry", "war": 75, "int": 74, "lead": 88, "vit": 80, "skill": {"id": "virtue", "name": "인덕", "charge": 240}, "pool": "free"},
+  {"id": "guanyu", "name": "관우", "faction": "촉", "troop": "cavalry", "war": 97, "int": 75, "lead": 95, "vit": 90, "skill": {"id": "qinglong", "name": "청룡언월참", "charge": 160}, "pool": "free"},
+  {"id": "zhangfei", "name": "장비", "faction": "촉", "troop": "spear", "war": 98, "int": 30, "lead": 85, "vit": 95, "skill": {"id": "roar", "name": "장판교 일갈", "charge": 200}, "pool": "free"},
+  {"id": "zhaoyun", "name": "조운", "faction": "촉", "troop": "cavalry", "war": 96, "int": 76, "lead": 90, "vit": 88, "skill": {"id": "dash", "name": "단기돌파", "charge": 180}, "pool": "free"},
+  {"id": "zhugeliang", "name": "제갈량", "faction": "촉", "troop": "strategist", "war": 30, "int": 100, "lead": 95, "vit": 60, "skill": {"id": "bagua", "name": "팔진도", "charge": 240}, "pool": "free"},
+  {"id": "caocao", "name": "조조", "faction": "위", "troop": "infantry", "war": 72, "int": 91, "lead": 98, "vit": 75, "skill": {"id": "rally", "name": "간웅의 호령", "charge": 260}, "pool": "free"},
+  {"id": "xiahoudun", "name": "하후돈", "faction": "위", "troop": "infantry", "war": 90, "int": 58, "lead": 86, "vit": 92, "skill": {"id": "unyielding", "name": "불굴", "charge": 220}, "pool": "free"},
+  {"id": "zhouyu", "name": "주유", "faction": "오", "troop": "archer", "war": 70, "int": 96, "lead": 92, "vit": 65, "skill": {"id": "firearrow", "name": "화시", "charge": 200}, "pool": "free"},
+  {"id": "lubu", "name": "여포", "faction": "군웅", "troop": "cavalry", "war": 100, "int": 26, "lead": 70, "vit": 100, "skill": {"id": "rampage", "name": "방천화극 난무", "charge": 180}, "pool": "free"},
+  {"id": "chengyuanzhi", "name": "정원지", "faction": "황건", "troop": "infantry", "war": 66, "int": 28, "lead": 55, "vit": 72, "skill": {"id": "rally", "name": "황천당립", "charge": 300}, "pool": "campaign"},
+  {"id": "zhangbao", "name": "장보", "faction": "황건", "troop": "strategist", "war": 42, "int": 78, "lead": 70, "vit": 62, "skill": {"id": "firearrow", "name": "요술 · 화염", "charge": 230}, "pool": "campaign"},
+  {"id": "zhangjiao", "name": "장각", "faction": "황건", "troop": "strategist", "war": 30, "int": 94, "lead": 90, "vit": 72, "skill": {"id": "firearrow", "name": "태평요술 · 낙뢰", "charge": 170}, "pool": "campaign"},
+  {"id": "huaxiong", "name": "화웅", "faction": "동탁", "troop": "cavalry", "war": 92, "int": 36, "lead": 76, "vit": 92, "skill": {"id": "rampage", "name": "맹장의 일격", "charge": 200}, "pool": "campaign"},
+  {"id": "dongzhuo", "name": "동탁", "faction": "동탁", "troop": "infantry", "war": 84, "int": 62, "lead": 78, "vit": 96, "skill": {"id": "unyielding", "name": "폭정", "charge": 240}, "pool": "campaign"}
+]

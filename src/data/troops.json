@@ -1,0 +1,66 @@
+[
+  {
+    "id": "infantry",
+    "name": "보병",
+    "symbol": "■",
+    "hp": 110,
+    "atk": 10,
+    "reach": 3,
+    "speed": 36,
+    "attackTicks": 20,
+    "ranged": false,
+    "strongAgainst": "spear"
+  },
+  {
+    "id": "spear",
+    "name": "창병",
+    "symbol": "◆",
+    "hp": 100,
+    "atk": 10,
+    "reach": 7,
+    "speed": 34,
+    "attackTicks": 22,
+    "ranged": false,
+    "strongAgainst": "cavalry"
+  },
+  {
+    "id": "cavalry",
+    "name": "기병",
+    "symbol": "▬",
+    "hp": 120,
+    "atk": 12,
+    "reach": 3,
+    "speed": 66,
+    "attackTicks": 20,
+    "ranged": false,
+    "chargeMul": 1.8,
+    "strongAgainst": "archer"
+  },
+  {
+    "id": "archer",
+    "name": "궁병",
+    "symbol": "●",
+    "hp": 70,
+    "atk": 8,
+    "reach": 140,
+    "speed": 34,
+    "attackTicks": 30,
+    "ranged": true,
+    "projectileSpeed": 320,
+    "strongAgainst": "infantry"
+  },
+  {
+    "id": "strategist",
+    "name": "책사병",
+    "symbol": "✚",
+    "hp": 60,
+    "atk": 11,
+    "reach": 120,
+    "speed": 32,
+    "attackTicks": 50,
+    "ranged": true,
+    "projectileSpeed": 220,
+    "splash": 22,
+    "strongAgainst": null
+  }
+]

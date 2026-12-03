@@ -1,0 +1,56 @@
+[
+  {
+    "id": "fire",
+    "name": "화계",
+    "key": 1,
+    "cost": 40,
+    "radius": 70,
+    "targeted": true,
+    "desc": "5초 동안 불타는 땅: 안의 적이 계속 피해를 입고 사기가 떨어진다"
+  },
+  {
+    "id": "water",
+    "name": "수공",
+    "key": 2,
+    "cost": 45,
+    "radius": 90,
+    "targeted": true,
+    "desc": "물살로 적을 밀어내고 4초 동안 느리게 만든다"
+  },
+  {
+    "id": "rocks",
+    "name": "낙석",
+    "key": 3,
+    "cost": 30,
+    "radius": 45,
+    "targeted": true,
+    "desc": "좁은 곳에 바위를 떨어뜨려 큰 피해. 무장 저격용"
+  },
+  {
+    "id": "ambush",
+    "name": "매복",
+    "key": 4,
+    "cost": 35,
+    "radius": 80,
+    "targeted": true,
+    "desc": "15초 동안 숨겨 둔 복병: 적이 들어오면 기습해 피해·공포·사기 하락"
+  },
+  {
+    "id": "charge",
+    "name": "전군 돌격",
+    "key": 5,
+    "cost": 35,
+    "radius": 0,
+    "targeted": false,
+    "desc": "6초 동안 아군 전체 공격 +20%, 속도 +30%, 사기 +10"
+  },
+  {
+    "id": "wall",
+    "name": "철벽",
+    "key": 6,
+    "cost": 40,
+    "radius": 110,
+    "targeted": true,
+    "desc": "6초 동안 범위 안 아군이 받는 피해 절반"
+  }
+]
